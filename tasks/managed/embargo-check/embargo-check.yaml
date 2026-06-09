@@ -129,7 +129,7 @@ spec:
         - name: sourceDataArtifact
           value: $(params.sourceDataArtifact)
     - name: check-issues
-      image: quay.io/konflux-ci/release-service-utils@sha256:0e30ef7b9cf668e8691ae55d04766ae9b8ca2be7e0fa9233227689c1d60a1b96
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:6256e09f6e38c63c3f25538dd3aa60691fab124f7e00d29eb271b1adc71c1698
       computeResources:
         limits:
           memory: 64Mi
@@ -263,7 +263,7 @@ spec:
         fi
         exit $RC
     - name: check-cves
-      image: quay.io/konflux-ci/release-service-utils@sha256:0e30ef7b9cf668e8691ae55d04766ae9b8ca2be7e0fa9233227689c1d60a1b96
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:6256e09f6e38c63c3f25538dd3aa60691fab124f7e00d29eb271b1adc71c1698
       computeResources:
         limits:
           memory: 512Mi
